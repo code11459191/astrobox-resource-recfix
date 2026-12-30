@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "recfix",
+    "restype": "canopus",
+    "name": "Recfix录音机解容",
+    "description": "还在为录音机存储不足无法录音担忧吗？\nRecFix 只专注解决一个问题：官方录音机“存储空间不足，无法录音”的拦截。官方在录音前强制要求可用空间大于 100.2MB（约 7.5 小时录音预留），导致明明显示还有几十 MB 空闲也拒绝开录。RecFix可轻松解决此问题；全程不改 Flash、不 Hook 系统代码、不触碰任何录音文件与索引。模块激活即自动开启，界面只保留绕过状态、真实可用空间和一个开启/关闭开关，随时一键恢复原厂限制，不激活模块时完全为原厂行为。\n本模块目前仅支持小米手环10pro，固件3. 0.101.043，其他设备、固件未进行任何测试",
+    "preview": [
+      "media/recfix-preview-ui.webp"
+    ],
+    "icon": "media/recfix-icon-1024.webp",
+    "cover": "media/recfix-cover-3x2.webp",
+    "author": [
+      {
+        "name": "people_man",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "2.0.0",
+      "file_name": "downloads/recfix-2.0.0.canopus",
+      "versionCode": 5,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {}
+}
